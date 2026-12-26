@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="Web/assets/icons/Logo-text.png" width="420" alt="ZERITX">
+<img src="https://github.com/KostyaKoK/ZeritX-Website/assets/icons/Logo-text.png" width="420" alt="ZERITX">
 
 # ZERITX Engine
 
